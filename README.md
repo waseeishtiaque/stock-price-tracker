@@ -22,12 +22,22 @@ A portfolio analysis project (DBI Portfolio — Project 2) that downloads histor
 | 3 | AAPL offered the best balance of risk and reward |
 | 4 | JPM and AAPL have very low correlation — good for diversification |
 
+## Interactive app
+
+`app.py` is a Streamlit version of the same analysis — pick any tickers and any year at runtime instead of the fixed AAPL/MSFT/JPM/2024 combo in the notebook, and it re-downloads and re-plots on demand.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
 ## Tools
 
 - Python 3.10
 - pandas
 - yfinance
 - matplotlib
+- Streamlit
 - Jupyter Notebook
 
 ## Running it
